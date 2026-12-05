@@ -4,6 +4,12 @@ A real-time machine learning application that monitors the USD/PKR exchange rate
 
 The application is built with Python and Streamlit and uses a pre-trained online machine learning model to make continuous predictions from live market data.
 
+## Live Demo 
+
+Try the deployed application:
+
+https://usd-pkr-ai-prediction-bykboqvhh8ak5cgvjvub2f.streamlit.app/
+
 ## Project Overview
 
 The **USD/PKR Real-Time AI Prediction System** is designed to demonstrate how machine learning can be integrated with real-time financial data.
@@ -361,12 +367,6 @@ Potential improvements include:
 * Model drift monitoring
 * Cloud deployment
 * Improved dashboard analytics
-
-## Live Demo 
-
-Try the deployed application:
-
-https://usd-pkr-ai-prediction-bykboqvhh8ak5cgvjvub2f.streamlit.app/
 
 ## Disclaimer 
 
